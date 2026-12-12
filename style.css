@@ -128,8 +128,18 @@ main {
   color: var(--green);
 }
 
-.lead,
-.placeholder {
+/* Clickable project title */
+.project-title-link {
+  color: var(--green);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.project-title-link:hover {
+  color: var(--blue);
+}
+
+.lead {
   color: var(--muted);
   font-size: 1.05rem;
 }
